@@ -1,6 +1,6 @@
 # POS
 
-[![CI](https://github.com/JohnCarl-30/pos/actions/workflows/ci.yml/badge.svg)](https://github.com/JohnCarl-30/pos/actions/workflows/ci.yml)
+[![CI](https://github.com/dyeyyyccc/pos/actions/workflows/ci.yml/badge.svg)](https://github.com/dyeyyyccc/pos/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A free, open-source point of sale for shops, cafés and restaurants. Self-host it with your own Supabase database: your sales data stays yours.

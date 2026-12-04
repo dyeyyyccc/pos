@@ -6,7 +6,7 @@ This POS stores sales, cash and staff accounts, so security reports are taken se
 
 Please **don't open a public issue.** Report it privately instead:
 
-1. Go to [Security → Report a vulnerability](https://github.com/JohnCarl-30/pos/security/advisories/new).
+1. Go to [Security → Report a vulnerability](https://github.com/dyeyyyccc/pos/security/advisories/new).
 2. Describe what an attacker could do, the steps to reproduce it, and the version or commit you tested.
 
 You'll get a reply within 7 days. Once a fix is released, the advisory is published with credit to you, unless you'd rather stay anonymous.

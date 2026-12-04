@@ -28,7 +28,7 @@ This spec covers only the foundation. Later sub-projects each get their own spec
 | Tax & currency | Per-store currency, per-store tax rates, per-store tax-inclusive or tax-exclusive pricing | Covers VAT, GST and US sales tax |
 | Receipt numbers | Sequential per register | Standard and auditable |
 | Design | Reuse `sales-crm` look and `_ui`; the Register is touch-optimised | No separate design exists; consistent with the CRM |
-| Repo | Fresh `JohnCarl-30/pos`, starter files copied from `sales-crm` | Clean history and name; CRM untouched |
+| Repo | Fresh `dyeyyyccc/pos`, starter files copied from `sales-crm` | Clean history and name; CRM untouched |
 
 ## A. Repo setup
 

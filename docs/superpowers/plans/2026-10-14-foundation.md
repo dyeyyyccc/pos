@@ -5039,14 +5039,14 @@ Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
 
 - [ ] **Step 1: Ask the user before anything leaves the machine**
 
-Ask: "Ready to publish? I'll create the public GitHub repo `JohnCarl-30/pos`, push `main` (the spec commit), push `foundation-7c2e`, open a PR and merge it." Stop until they say yes.
+Ask: "Ready to publish? I'll create the public GitHub repo `dyeyyyccc/pos`, push `main` (the spec commit), push `foundation-7c2e`, open a PR and merge it." Stop until they say yes.
 
 - [ ] **Step 2: On approval, create the repo and push**
 
 ```bash
 cd /Users/dyeyyyc/Documents/pos
-git ls-remote --heads https://github.com/JohnCarl-30/pos.git 2>/dev/null || true
-gh repo create JohnCarl-30/pos --public --description "Open-source point of sale for shops, cafés and restaurants" --source . --remote origin
+git ls-remote --heads https://github.com/dyeyyyccc/pos.git 2>/dev/null || true
+gh repo create dyeyyyccc/pos --public --description "Open-source point of sale for shops, cafés and restaurants" --source . --remote origin
 git push -u origin main
 git ls-remote --heads origin foundation-7c2e
 git push -u origin foundation-7c2e

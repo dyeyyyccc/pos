@@ -11,4 +11,4 @@ In short:
 
 ## Reporting
 
-If someone breaks these rules, contact the maintainer, [@JohnCarl-30](https://github.com/JohnCarl-30), through GitHub. Reports are kept confidential. The maintainer may remove comments, close issues, or block people who don't follow this code, in line with the Contributor Covenant's enforcement guidelines.
+If someone breaks these rules, contact the maintainer, [@dyeyyyccc](https://github.com/dyeyyyccc), through GitHub. Reports are kept confidential. The maintainer may remove comments, close issues, or block people who don't follow this code, in line with the Contributor Covenant's enforcement guidelines.
